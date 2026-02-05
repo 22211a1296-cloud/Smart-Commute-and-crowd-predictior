@@ -1,7 +1,8 @@
 Smart Commute & Crowd Predictor
 
 Machine Learning–Based Web Application
-🔗 Project Link:http://127.0.0.1:5000/
+🔗 Project Link:  http://127.0.0.1:5000
+
 
 Technologies: Python, Flask, Machine Learning, scikit-learn, Pandas, NumPy, HTML, CSS, JavaScript, Joblib, VS Code
 
