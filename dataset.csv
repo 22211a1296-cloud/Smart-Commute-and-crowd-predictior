@@ -1,0 +1,10 @@
+hour,traffic_level,user_count,crowd_level
+7,80,200,High
+8,90,250,High
+9,70,180,Medium
+10,40,90,Low
+11,30,60,Low
+17,85,220,High
+18,95,300,High
+19,60,150,Medium
+20,35,70,Low
